@@ -1,4 +1,3 @@
-![Hover Text](https://github.com/CocoNell/TechWriting-Portfolio/blob/main/exampleimage.PNG)# Title of my Document
 ## Sub-Title
 Here is my documentation
 
