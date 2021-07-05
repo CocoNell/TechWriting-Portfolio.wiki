@@ -1,3 +1,10 @@
+# Table of Contents
+[The Title](title-of-my-Document)
+
+[Section 2](subtitle)
+
+# Title of My Document
+
 ## Sub-Title
 Here is my documentation
 
