@@ -5,3 +5,5 @@ Here is my documentation
 ---|---|--- |---
 
 ![This is an image](https://github.com/CocoNell/TechWriting-Portfolio/blob/main/exampleimage.PNG)
+
+[Carolyn O'Connell](Mailto:oconnell4@cox.net)
